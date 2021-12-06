@@ -26,5 +26,5 @@ Jamie An, Abraham Fong, Nicole Tademaru, Kenny Cheng
 * Implement connection between User Profile front-end and backend. Create actions and reducers for User Profile - **Kenny**
 
 ### December 10
-* Test functionality across whole webpage - **Jamie/Nicole**
+* Test functionality across whole webpage. Push to Heroku - **Jamie/Nicole**
 * Publish Production README and refine CSS - **Abraham/Kenny**
