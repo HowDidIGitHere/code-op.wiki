@@ -2,13 +2,13 @@
 Jamie An, Abraham Fong, Nicole Tademaru, Kenny Cheng
 
 ### December 5-6
-* Create User Auth backend - **Jamie**
+* Create User Auth backend - **Jamie/Abraham**
 * Plan backend architecture - **Abraham**
 * Build skeleton React site - **Nicole**
 * Implement connection between front-end and backend. Create actions and reducers for User Auth - **Kenny**
 
 ### December 7
-* Create database and routes for Projects and Goals - **Jamie**
+* Create database and routes for Projects and Goals - **Jamie/Abraham**
 * Implement connection between Projects front-end and backend. Create actions and reducers for Projects - **Abraham**
 * Create and style Projects Component (New/Update). Create/style splash page - **Nicole**
 * Create and style User Auth component modal - **Kenny**
