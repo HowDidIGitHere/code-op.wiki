@@ -1,5 +1,8 @@
 # Group Members and Work Breakdown
-Jamie An, Abraham Fong, Nicole Tademaru, Kenny Cheng
+
+***
+
+### Jamie An, Abraham Fong, Nicole Tademaru, Kenny Cheng
 
 ### December 5-6
 * Create User Auth backend - **Jamie/Abraham**
