@@ -11,7 +11,6 @@
 * Redux
 * Node.js
 * Axios
-* Bootstrap
 
 ## Technical Challenges:
 * Becoming comfortable with implementing newly introduced backend database and technology.
