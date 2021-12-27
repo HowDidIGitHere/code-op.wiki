@@ -5,7 +5,7 @@
 ### Jamie An, Abraham Fong, Nicole Tademaru, Kenny Cheng
 
 ### December 5-6
-* Create User Auth backend - **Jamie/Abraham**
+* Create User Auth backend - **Jamie**
 * Plan backend architecture - **Abraham**
 * Build skeleton React site - **Nicole**
 * Implement connection between front-end and backend. Create actions and reducers for User Auth - **Kenny**
